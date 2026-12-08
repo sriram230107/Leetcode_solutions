@@ -323,4 +323,8 @@ More solutions coming soon.
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0056-merge-intervals) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/sriram230107/Leetcode_sol/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
