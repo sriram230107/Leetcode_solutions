@@ -327,4 +327,5 @@ More solutions coming soon.
 |  |
 | ------- |
 | [0584-find-customer-referee](https://github.com/sriram230107/Leetcode_sol/tree/master/0584-find-customer-referee) |
+| [0595-big-countries](https://github.com/sriram230107/Leetcode_sol/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
