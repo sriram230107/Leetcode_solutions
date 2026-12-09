@@ -326,6 +326,7 @@ More solutions coming soon.
 ## Database
 |  |
 | ------- |
+| [0197-rising-temperature](https://github.com/sriram230107/Leetcode_sol/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/sriram230107/Leetcode_sol/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/sriram230107/Leetcode_sol/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/sriram230107/Leetcode_sol/tree/master/1148-article-views-i) |
