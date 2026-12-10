@@ -11,7 +11,7 @@ class Solution {
             if(val[strt] && bp.contains(s.substring(strt,end)))
             {
                 val[end]=true;
-
+                break;
             }
         }
        }
