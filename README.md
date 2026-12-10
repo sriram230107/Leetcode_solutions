@@ -330,6 +330,7 @@ More solutions coming soon.
 | [0584-find-customer-referee](https://github.com/sriram230107/Leetcode_sol/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/sriram230107/Leetcode_sol/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/sriram230107/Leetcode_sol/tree/master/1148-article-views-i) |
+| [1251-average-selling-price](https://github.com/sriram230107/Leetcode_sol/tree/master/1251-average-selling-price) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sriram230107/Leetcode_sol/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1517-find-users-with-valid-e-mails](https://github.com/sriram230107/Leetcode_sol/tree/master/1517-find-users-with-valid-e-mails) |
 | [1683-invalid-tweets](https://github.com/sriram230107/Leetcode_sol/tree/master/1683-invalid-tweets) |
