@@ -333,6 +333,7 @@ More solutions coming soon.
 ## Database
 |  |
 | ------- |
+| [0182-duplicate-emails](https://github.com/sriram230107/Leetcode_sol/tree/master/0182-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/sriram230107/Leetcode_sol/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/sriram230107/Leetcode_sol/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/sriram230107/Leetcode_sol/tree/master/0595-big-countries) |
