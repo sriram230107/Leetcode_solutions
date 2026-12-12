@@ -109,6 +109,7 @@ More solutions coming soon.
 | [0268-missing-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sriram230107/Leetcode_sol/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/sriram230107/Leetcode_sol/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/sriram230107/Leetcode_sol/tree/master/0347-top-k-frequent-elements) |
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0867-transpose-matrix) |
@@ -268,6 +269,7 @@ More solutions coming soon.
 | ------- |
 | [0101-symmetric-tree](https://github.com/sriram230107/Leetcode_sol/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sriram230107/Leetcode_sol/tree/master/0102-binary-tree-level-order-traversal) |
+| [0322-coin-change](https://github.com/sriram230107/Leetcode_sol/tree/master/0322-coin-change) |
 ## Binary Tree
 |  |
 | ------- |
@@ -289,6 +291,7 @@ More solutions coming soon.
 | [0139-word-break](https://github.com/sriram230107/Leetcode_sol/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/sriram230107/Leetcode_sol/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/sriram230107/Leetcode_sol/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/sriram230107/Leetcode_sol/tree/master/0322-coin-change) |
 ## Manacher
 |  |
 | ------- |
@@ -357,4 +360,12 @@ More solutions coming soon.
 |  |
 | ------- |
 | [0139-word-break](https://github.com/sriram230107/Leetcode_sol/tree/master/0139-word-break) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/sriram230107/Leetcode_sol/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/sriram230107/Leetcode_sol/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
