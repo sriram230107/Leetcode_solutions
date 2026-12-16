@@ -31,6 +31,7 @@ class Solution {
                                     arr.add(ans);
                                 }
                                 k++;
+                                l--;
 
                             }
                             if(sum<target)
