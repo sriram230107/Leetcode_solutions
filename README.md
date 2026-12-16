@@ -112,6 +112,7 @@ More solutions coming soon.
 | [0287-find-the-duplicate-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/sriram230107/Leetcode_sol/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/sriram230107/Leetcode_sol/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/sriram230107/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0867-transpose-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sriram230107/Leetcode_sol/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -164,6 +165,7 @@ More solutions coming soon.
 | [0383-ransom-note](https://github.com/sriram230107/Leetcode_sol/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sriram230107/Leetcode_sol/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/sriram230107/Leetcode_sol/tree/master/0424-longest-repeating-character-replacement) |
+| [0560-subarray-sum-equals-k](https://github.com/sriram230107/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sriram230107/Leetcode_sol/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Binary Search
 |  |
@@ -321,6 +323,7 @@ More solutions coming soon.
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sriram230107/Leetcode_sol/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/sriram230107/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1480-running-sum-of-1d-array) |
 ## Counting Sort
 |  |
