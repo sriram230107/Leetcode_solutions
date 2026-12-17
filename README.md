@@ -42,6 +42,7 @@ More solutions coming soon.
 | [0326-power-of-three](https://github.com/sriram230107/Leetcode_sol/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sriram230107/Leetcode_sol/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/sriram230107/Leetcode_sol/tree/master/0779-k-th-symbol-in-grammar) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sriram230107/Leetcode_sol/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [3870-count-commas-in-range](https://github.com/sriram230107/Leetcode_sol/tree/master/3870-count-commas-in-range) |
 ## String
@@ -204,6 +205,7 @@ More solutions coming soon.
 | [0268-missing-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/sriram230107/Leetcode_sol/tree/master/0342-power-of-four) |
+| [0779-k-th-symbol-in-grammar](https://github.com/sriram230107/Leetcode_sol/tree/master/0779-k-th-symbol-in-grammar) |
 ## Enumeration
 |  |
 | ------- |
@@ -252,6 +254,7 @@ More solutions coming soon.
 | [0326-power-of-three](https://github.com/sriram230107/Leetcode_sol/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sriram230107/Leetcode_sol/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/sriram230107/Leetcode_sol/tree/master/0779-k-th-symbol-in-grammar) |
 ## Design
 |  |
 | ------- |
