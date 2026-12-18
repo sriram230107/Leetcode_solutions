@@ -1,26 +1,18 @@
 class Solution {
-
-    public int dp(int i,int[] nums,int[] memo) {
-        if(i>=nums.length) {
-            return 0;
-        }
-
-        if(memo[i]!=-1) {
-            return memo[i];
-        }
-
-        int rob=nums[i]+dp(i+2,nums,memo);
-        int skip=dp(i+1,nums,memo);
-
-        memo[i]=Math.max(rob,skip);
-
-        return memo[i];
-    }
-
     public int rob(int[] nums) {
-        int[] memo=new int[nums.length];
-        Arrays.fill(memo,-1);
-
-        return dp(0,nums,memo);
+        int arr[]=new int[nums.length];
+        if(nums.length==1)
+        {
+            return nums[0];
+        }
+        arr[0]=nums[0];
+        arr[1]=Math.max(nums[0],nums[1]);
+        for(int i=2;i<nums.length;i++)
+        {
+            int rob=arr[i-2]+nums[i];
+            int skip=arr[i-1];
+            arr[i]=Math.max(rob,skip);
+        }
+        return arr[nums.length-1];
     }
 }
