@@ -33,6 +33,7 @@ More solutions coming soon.
 | [0048-rotate-image](https://github.com/sriram230107/Leetcode_sol/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/sriram230107/Leetcode_sol/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/sriram230107/Leetcode_sol/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/sriram230107/Leetcode_sol/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/sriram230107/Leetcode_sol/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sriram230107/Leetcode_sol/tree/master/0204-count-primes) |
@@ -310,6 +311,7 @@ More solutions coming soon.
 | [0022-generate-parentheses](https://github.com/sriram230107/Leetcode_sol/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/sriram230107/Leetcode_sol/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/sriram230107/Leetcode_sol/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/sriram230107/Leetcode_sol/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sriram230107/Leetcode_sol/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/sriram230107/Leetcode_sol/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/sriram230107/Leetcode_sol/tree/master/0152-maximum-product-subarray) |
@@ -382,6 +384,7 @@ More solutions coming soon.
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/sriram230107/Leetcode_sol/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/sriram230107/Leetcode_sol/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0509-fibonacci-number) |
 ## Brute-Force Search
