@@ -123,6 +123,7 @@ More solutions coming soon.
 | [0560-subarray-sum-equals-k](https://github.com/sriram230107/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/sriram230107/Leetcode_sol/tree/master/0994-rotting-oranges) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sriram230107/Leetcode_sol/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sriram230107/Leetcode_sol/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sriram230107/Leetcode_sol/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -242,6 +243,7 @@ More solutions coming soon.
 | [0048-rotate-image](https://github.com/sriram230107/Leetcode_sol/tree/master/0048-rotate-image) |
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/sriram230107/Leetcode_sol/tree/master/0994-rotting-oranges) |
 | [1572-matrix-diagonal-sum](https://github.com/sriram230107/Leetcode_sol/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/sriram230107/Leetcode_sol/tree/master/1672-richest-customer-wealth) |
 ## Simulation
@@ -293,6 +295,7 @@ More solutions coming soon.
 | [0101-symmetric-tree](https://github.com/sriram230107/Leetcode_sol/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sriram230107/Leetcode_sol/tree/master/0102-binary-tree-level-order-traversal) |
 | [0322-coin-change](https://github.com/sriram230107/Leetcode_sol/tree/master/0322-coin-change) |
+| [0994-rotting-oranges](https://github.com/sriram230107/Leetcode_sol/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
