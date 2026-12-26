@@ -134,6 +134,7 @@ More solutions coming soon.
 | [1672-richest-customer-wealth](https://github.com/sriram230107/Leetcode_sol/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/sriram230107/Leetcode_sol/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -182,6 +183,7 @@ More solutions coming soon.
 | [0424-longest-repeating-character-replacement](https://github.com/sriram230107/Leetcode_sol/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/sriram230107/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sriram230107/Leetcode_sol/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3842-toggle-light-bulbs](https://github.com/sriram230107/Leetcode_sol/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -206,6 +208,7 @@ More solutions coming soon.
 | [0268-missing-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sriram230107/Leetcode_sol/tree/master/0347-top-k-frequent-elements) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sriram230107/Leetcode_sol/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3842-toggle-light-bulbs](https://github.com/sriram230107/Leetcode_sol/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -256,6 +259,7 @@ More solutions coming soon.
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1929-concatenation-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/sriram230107/Leetcode_sol/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
