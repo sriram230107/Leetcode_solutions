@@ -137,6 +137,7 @@ More solutions coming soon.
 | [1929-concatenation-of-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/sriram230107/Leetcode_sol/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sriram230107/Leetcode_sol/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -365,6 +366,7 @@ More solutions coming soon.
 | [0238-product-of-array-except-self](https://github.com/sriram230107/Leetcode_sol/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/sriram230107/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1480-running-sum-of-1d-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sriram230107/Leetcode_sol/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting Sort
 |  |
 | ------- |
