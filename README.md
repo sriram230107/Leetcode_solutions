@@ -85,6 +85,7 @@ More solutions coming soon.
 | [0020-valid-parentheses](https://github.com/sriram230107/Leetcode_sol/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/sriram230107/Leetcode_sol/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sriram230107/Leetcode_sol/tree/master/0232-implement-queue-using-stacks) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sriram230107/Leetcode_sol/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Array
 |  |
 | ------- |
@@ -136,6 +137,7 @@ More solutions coming soon.
 | [1480-running-sum-of-1d-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1480-running-sum-of-1d-array) |
 | [1572-matrix-diagonal-sum](https://github.com/sriram230107/Leetcode_sol/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/sriram230107/Leetcode_sol/tree/master/1672-richest-customer-wealth) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sriram230107/Leetcode_sol/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/sriram230107/Leetcode_sol/tree/master/3842-toggle-light-bulbs) |
@@ -268,6 +270,7 @@ More solutions coming soon.
 | [0258-add-digits](https://github.com/sriram230107/Leetcode_sol/tree/master/0258-add-digits) |
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0867-transpose-matrix) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sriram230107/Leetcode_sol/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/sriram230107/Leetcode_sol/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
@@ -292,6 +295,7 @@ More solutions coming soon.
 | [0225-implement-stack-using-queues](https://github.com/sriram230107/Leetcode_sol/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sriram230107/Leetcode_sol/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/sriram230107/Leetcode_sol/tree/master/0387-first-unique-character-in-a-string) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sriram230107/Leetcode_sol/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Linked List
 |  |
 | ------- |
