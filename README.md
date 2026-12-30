@@ -107,6 +107,7 @@ More solutions coming soon.
 | [0055-jump-game](https://github.com/sriram230107/Leetcode_sol/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/sriram230107/Leetcode_sol/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/sriram230107/Leetcode_sol/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sriram230107/Leetcode_sol/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sriram230107/Leetcode_sol/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0136-single-number) |
@@ -154,6 +155,7 @@ More solutions coming soon.
 | [0018-4sum](https://github.com/sriram230107/Leetcode_sol/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sriram230107/Leetcode_sol/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0061-rotate-list](https://github.com/sriram230107/Leetcode_sol/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/sriram230107/Leetcode_sol/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sriram230107/Leetcode_sol/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sriram230107/Leetcode_sol/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/sriram230107/Leetcode_sol/tree/master/0141-linked-list-cycle) |
@@ -215,6 +217,7 @@ More solutions coming soon.
 | [0018-4sum](https://github.com/sriram230107/Leetcode_sol/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/sriram230107/Leetcode_sol/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/sriram230107/Leetcode_sol/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sriram230107/Leetcode_sol/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/sriram230107/Leetcode_sol/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sriram230107/Leetcode_sol/tree/master/0217-contains-duplicate) |
@@ -400,6 +403,7 @@ More solutions coming soon.
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/sriram230107/Leetcode_sol/tree/master/0075-sort-colors) |
 ## Database
 |  |
 | ------- |
@@ -431,4 +435,8 @@ More solutions coming soon.
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/sriram230107/Leetcode_sol/tree/master/0322-coin-change) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sriram230107/Leetcode_sol/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
