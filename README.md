@@ -141,6 +141,7 @@ More solutions coming soon.
 | [0435-non-overlapping-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0435-non-overlapping-intervals) |
 | [0560-subarray-sum-equals-k](https://github.com/sriram230107/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
+| [0611-valid-triangle-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0611-valid-triangle-number) |
 | [0867-transpose-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/sriram230107/Leetcode_sol/tree/master/0994-rotting-oranges) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sriram230107/Leetcode_sol/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -180,6 +181,7 @@ More solutions coming soon.
 | [0344-reverse-string](https://github.com/sriram230107/Leetcode_sol/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/sriram230107/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sriram230107/Leetcode_sol/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0611-valid-triangle-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0611-valid-triangle-number) |
 | [1768-merge-strings-alternately](https://github.com/sriram230107/Leetcode_sol/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
@@ -227,6 +229,7 @@ More solutions coming soon.
 | [0349-intersection-of-two-arrays](https://github.com/sriram230107/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sriram230107/Leetcode_sol/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0611-valid-triangle-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0611-valid-triangle-number) |
 ## Sorting
 |  |
 | ------- |
@@ -254,6 +257,7 @@ More solutions coming soon.
 | [0414-third-maximum-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/sriram230107/Leetcode_sol/tree/master/0451-sort-characters-by-frequency) |
+| [0611-valid-triangle-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0611-valid-triangle-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sriram230107/Leetcode_sol/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3842-toggle-light-bulbs](https://github.com/sriram230107/Leetcode_sol/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
@@ -400,6 +404,7 @@ More solutions coming soon.
 | [0324-wiggle-sort-ii](https://github.com/sriram230107/Leetcode_sol/tree/master/0324-wiggle-sort-ii) |
 | [0409-longest-palindrome](https://github.com/sriram230107/Leetcode_sol/tree/master/0409-longest-palindrome) |
 | [0435-non-overlapping-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0435-non-overlapping-intervals) |
+| [0611-valid-triangle-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0611-valid-triangle-number) |
 ## Trie
 |  |
 | ------- |
