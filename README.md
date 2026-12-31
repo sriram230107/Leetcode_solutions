@@ -102,6 +102,7 @@ More solutions coming soon.
 | [0035-search-insert-position](https://github.com/sriram230107/Leetcode_sol/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/sriram230107/Leetcode_sol/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/sriram230107/Leetcode_sol/tree/master/0041-first-missing-positive) |
+| [0047-permutations-ii](https://github.com/sriram230107/Leetcode_sol/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/sriram230107/Leetcode_sol/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/sriram230107/Leetcode_sol/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/sriram230107/Leetcode_sol/tree/master/0053-maximum-subarray) |
@@ -226,6 +227,7 @@ More solutions coming soon.
 | [0015-3sum](https://github.com/sriram230107/Leetcode_sol/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/sriram230107/Leetcode_sol/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/sriram230107/Leetcode_sol/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/sriram230107/Leetcode_sol/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/sriram230107/Leetcode_sol/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/sriram230107/Leetcode_sol/tree/master/0075-sort-colors) |
@@ -394,6 +396,7 @@ More solutions coming soon.
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/sriram230107/Leetcode_sol/tree/master/0022-generate-parentheses) |
+| [0047-permutations-ii](https://github.com/sriram230107/Leetcode_sol/tree/master/0047-permutations-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
