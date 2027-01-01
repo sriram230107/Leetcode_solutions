@@ -143,6 +143,7 @@ More solutions coming soon.
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
 | [0611-valid-triangle-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0611-valid-triangle-number) |
 | [0867-transpose-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0867-transpose-matrix) |
+| [0905-sort-array-by-parity](https://github.com/sriram230107/Leetcode_sol/tree/master/0905-sort-array-by-parity) |
 | [0994-rotting-oranges](https://github.com/sriram230107/Leetcode_sol/tree/master/0994-rotting-oranges) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sriram230107/Leetcode_sol/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sriram230107/Leetcode_sol/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -182,6 +183,7 @@ More solutions coming soon.
 | [0349-intersection-of-two-arrays](https://github.com/sriram230107/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sriram230107/Leetcode_sol/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0611-valid-triangle-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0611-valid-triangle-number) |
+| [0905-sort-array-by-parity](https://github.com/sriram230107/Leetcode_sol/tree/master/0905-sort-array-by-parity) |
 | [1768-merge-strings-alternately](https://github.com/sriram230107/Leetcode_sol/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sriram230107/Leetcode_sol/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
@@ -258,6 +260,7 @@ More solutions coming soon.
 | [0435-non-overlapping-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/sriram230107/Leetcode_sol/tree/master/0451-sort-characters-by-frequency) |
 | [0611-valid-triangle-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0611-valid-triangle-number) |
+| [0905-sort-array-by-parity](https://github.com/sriram230107/Leetcode_sol/tree/master/0905-sort-array-by-parity) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sriram230107/Leetcode_sol/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3842-toggle-light-bulbs](https://github.com/sriram230107/Leetcode_sol/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
