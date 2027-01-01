@@ -139,6 +139,7 @@ More solutions coming soon.
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0414-third-maximum-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0435-non-overlapping-intervals) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/sriram230107/Leetcode_sol/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sriram230107/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
 | [0611-valid-triangle-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0611-valid-triangle-number) |
@@ -216,6 +217,7 @@ More solutions coming soon.
 | [0389-find-the-difference](https://github.com/sriram230107/Leetcode_sol/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/sriram230107/Leetcode_sol/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/sriram230107/Leetcode_sol/tree/master/0424-longest-repeating-character-replacement) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/sriram230107/Leetcode_sol/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/sriram230107/Leetcode_sol/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/sriram230107/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sriram230107/Leetcode_sol/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -260,6 +262,7 @@ More solutions coming soon.
 | [0389-find-the-difference](https://github.com/sriram230107/Leetcode_sol/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0435-non-overlapping-intervals) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/sriram230107/Leetcode_sol/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/sriram230107/Leetcode_sol/tree/master/0451-sort-characters-by-frequency) |
 | [0611-valid-triangle-number](https://github.com/sriram230107/Leetcode_sol/tree/master/0611-valid-triangle-number) |
 | [0905-sort-array-by-parity](https://github.com/sriram230107/Leetcode_sol/tree/master/0905-sort-array-by-parity) |
