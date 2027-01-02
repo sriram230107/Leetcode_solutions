@@ -108,6 +108,7 @@ More solutions coming soon.
 | [0048-rotate-image](https://github.com/sriram230107/Leetcode_sol/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/sriram230107/Leetcode_sol/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/sriram230107/Leetcode_sol/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/sriram230107/Leetcode_sol/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/sriram230107/Leetcode_sol/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/sriram230107/Leetcode_sol/tree/master/0066-plus-one) |
@@ -314,6 +315,7 @@ More solutions coming soon.
 | ------- |
 | [0036-valid-sudoku](https://github.com/sriram230107/Leetcode_sol/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/sriram230107/Leetcode_sol/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0054-spiral-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0867-transpose-matrix) |
@@ -323,6 +325,7 @@ More solutions coming soon.
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/sriram230107/Leetcode_sol/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/sriram230107/Leetcode_sol/tree/master/0258-add-digits) |
 | [0566-reshape-the-matrix](https://github.com/sriram230107/Leetcode_sol/tree/master/0566-reshape-the-matrix) |
